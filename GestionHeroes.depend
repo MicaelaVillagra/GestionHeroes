@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1783009711 source:/home/mica/Codigo/GestionDeHeroesNuevaVersion/GestionHeroes/Funciones.cpp
+	<iostream>
+	<cstdlib>
+	<clocale>
+	"Funciones.h"
+
+1783009511 /home/mica/Codigo/GestionDeHeroesNuevaVersion/GestionHeroes/Funciones.h
+
+1783009519 source:/home/mica/Codigo/GestionDeHeroesNuevaVersion/GestionHeroes/main.cpp
+	<iostream>
+	<cstdlib>
+	<clocale>
+	"Funciones.h"
+
